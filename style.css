@@ -1,0 +1,70 @@
+.container{
+    width: 300px;
+    height: 300px;
+    border-width: 20px;       /*border-i hastutyun*/
+    border-color: rgb(90, 197, 78);   /*border-i guyn*/
+    border-style: solid;     /*border-i tesak(ուղիղ գիծ)*/
+
+
+    border-style: dotted;   /*border-i tesak(կետեր)*/
+    border-style: dashed;   /*border-i tesak(ընդհատված գիծ)*/
+    border-style: double;   /*border-i tesak(կրկնակի գիծ)*/
+    border-style: groove;   /*border-i tesak(3d)*/
+    
+}
+
+.container2{
+    width: 300px;
+    height: 300px;
+    /* border: 5px solid red;
+    arajin arjeq@ borderi hastutyunn e
+    erkrord arjeq@ borderi tesak@
+    errord arjeq@ borderi guyn@
+    */
+
+    border-left: 10px double red;   /*dzax ezragic*/
+    border-right: 30px dotted blue;  /*aj ezragic*/
+    border-top: 5px solid;               /*verevi ezragic*/
+    border-bottom: 8px dashed lime;    /*nerqevi ezragic*/
+
+    background-color: black;
+    
+}
+
+.title{
+    color: aquamarine;
+    background: rgb(199, 29, 80);
+    border: 5px solid;
+}
+
+.container3{
+    width: 800px;
+    height: 500px;
+    border: 1px solid;
+    background-image: url(m1000x1000.jpg);
+    /* background-size: contain; */ /*nkar@ zbaxecnum e aynqan taracq vorqan ir chapn e,azat mnacac hatvacnerum nkar@ krknvum e*/
+
+    /* background-size: cover; */ /*nkar@ zbaxecnum e elementi amboxj taracq@(aranc krknutyunneri)*/
+
+    /* background-repeat: no-repeat; */  /*nkari krknutyun@ argelum e*/
+    background-position:center; /*nkari dirq@(vercnum e nkari kentron@)*/
+    background-size: cover;
+    /* background-size: 59% 50%; */
+    /* arajin arjeq@  hamapatasxanum e width-in sik erkrod arjeq@ height-in */
+
+
+}
+
+.container4{
+    width: 100%;
+    height: 100vh;
+    /* background: black; */
+    background-image:url(5e7b211aec05c4921c000014.jpeg) ;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+p{
+    font-size: 25px;
+}
